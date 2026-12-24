@@ -6,6 +6,7 @@ Original project software and documentation are available under the MIT License.
 - Heritage native: DM Sans OFL in assets/typefaces.
 - Edition II: DM Sans and Barlow notices in Artwork and Artwork/Barlow.
 - Southbound: seven font notices accompanying the source fonts in tools/fonts.
+- Punch: Barlow and DM Sans notices in Source/Artwork/Barlow and Source/Artwork/Type. Original code-drawn scenes and AI-assisted paintings are imagined tributes; no zoo photographs or endorsement are included.
 - Edge 540: Inter and DM Sans notices in docs/licenses.
 
 Garmin and Connect IQ identify the compatible devices and development APIs, not an affiliation. Download the Garmin SDK and official device profiles separately under Garmin's terms. No Garmin SDK binaries, signing keys or personal records are redistributed. Earlier Claude, Haystack and other private character designs are intentionally omitted.

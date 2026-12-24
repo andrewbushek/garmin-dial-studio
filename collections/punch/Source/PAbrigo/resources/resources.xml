@@ -1,0 +1,14 @@
+<resources>
+    <strings><string id="AppName">Punch · Abrigo</string></strings>
+    <bitmaps>
+        <bitmap id="Launcher" filename="Launcher.png"/>
+        <bitmap id="Plate" filename="Plate.png" automaticPalette="true" compress="true" dithering="none"/>
+    </bitmaps>
+    <fonts>
+        <font id="Calendar" filename="Calendar.fnt" antialias="true"/>
+        <font id="Inset" filename="Inset.fnt" antialias="true"/>
+        <font id="Primary" filename="Primary.fnt" antialias="true"/>
+        <font id="Rest" filename="Rest.fnt" antialias="true"/>
+        <font id="TimeFace" filename="TimeFace.fnt" antialias="true"/>
+    </fonts>
+</resources>

@@ -10,3 +10,5 @@
 **/build/
 **/__pycache__/
 .DS_Store
+**/Builds/
+edge-540-release/
