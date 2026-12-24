@@ -1,19 +1,28 @@
 # Garmin Dial Studio
 
-Independent Connect IQ watch faces and Edge 540 ride screens. This is a curated source release drawn from original design experiments, not the complete private development history.
+Independent Connect IQ watch-face collections and Edge 540 ride screens, designed through AI-assisted exploration and iteration.
 
-## Watch faces
-* **Heritage**: Colapinto 43, Colapinto Pit Board, Franco 43 Modern, Franco Apex, Franco Grid 43, Franco Sector 43, Celeste Modern, Celeste Classic and Celeste Condensed.
-* **Edition II (sharp typography)**: Celeste Circuit, Celeste Clásico, Deep Forest and Lobo Marino Sur.
-* **Southbound**: Patagonia Field, Peniche Tide, Buenos Aires Sector, Parc Fermé and Scout + Tilde Signal.
+**18 released watch faces · 2 Edge 540 data fields · 5 collection categories**
 
-![Colapinto 43](watch-faces/heritage/refined-project/previews/colapinto-43.png)
+Click a collection to browse its dials and source. Each app remains independently buildable; no private history, signing keys, or Garmin SDK are included.
 
-## Edge 540
+## Collections
 
-Fuga 43 Ride II and Bone Endurance II: watts, live and average HR, distance, live and average speed. Both speed numbers are mph, regardless of distance units. Run the historical reproducible tests with Python 3 and Pillow: cd edge-540 && python tests/verify.py. The included original test archive used a simulator-host drawing surface; the additional exact Edge 540 simulator image shows the later signed builds.
+<table>
+<tr>
+<td align="center"><a href="collections/43/README.md"><img src="watch-faces/heritage/refined-project/previews/colapinto-43.png" width="156" alt="43"><br><b>43</b><br>7 designs</a></td>
+<td align="center"><a href="collections/punch/README.md"><b>Punch</b><br>5 planned designs<br>Awaiting artwork clearance</a></td>
+<td align="center"><a href="collections/dots/README.md"><img src="watch-faces/southbound/previews/signal-active.png" width="156" alt="Little Dots"><br><b>Little Dots</b><br>1 designs</a></td>
+<td align="center"><a href="collections/other-dials/README.md"><img src="watch-faces/edition-ii/previews/DeepForest-Awake.png" width="156" alt="Other dials"><br><b>Other dials</b><br>10 designs</a></td>
+<td align="center"><a href="collections/edge-540/README.md"><img src="edge-540/previews/Edge-540-Actual-MPH-Simulator.png" width="156" alt="Edge 540"><br><b>Edge 540</b><br>2 designs</a></td>
+</tr>
+</table>
 
-![Edge simulator proof](edge-540/previews/Edge-540-Actual-MPH-Simulator.png)
+- **[43](collections/43/README.md)**: Franco Colapinto-inspired racing dials. Independent fan designs; not endorsed by any driver or racing team.
+- **[Punch](collections/punch/README.md)**: Un homenaje a Punch: five imagined dials, pending separate artwork release clearance.
+- **[Little Dots](collections/dots/README.md)**: Scout & Tilde Signal, the latest companion design, animated on wake. Earlier companion experiments remain private.
+- **[Other dials](collections/other-dials/README.md)**: Argentina, mountain, ocean, classic and travel-inspired dials.
+- **[Edge 540](collections/edge-540/README.md)**: Full-screen cycling data fields with watts, live and average HR, distance, live and average speed in mph.
 
 ## Build
 
@@ -27,7 +36,7 @@ For Edge, use the edge540 target. Follow its ride setup notes for a single-field
 
 ## Validation and scope
 
-The earlier collection compiled with SDK 9.2.0. Edition II also compiled; that revision's simulator startup was not verified. Southbound and the final mph Edge builds had separate simulator proofs. This curated source export has not been independently rebuilt as a whole. Rebuild and test the selected project before installing. Battery life, outdoor contrast and on-device performance are not guaranteed. Preview metrics are illustrative or simulated.
+The earlier collection compiled with SDK 9.2.0. Edition II also compiled; that revision's simulator startup was not verified. Southbound and the final mph Edge builds had separate simulator proofs. Punch compiled previously with SDK 9.2.0, but simulator startup failed; its previews are modeled images. This curated source export has not been independently rebuilt as a whole. Rebuild and test the selected project before installing. Battery life, outdoor contrast and on-device performance are not guaranteed. Preview metrics are illustrative or simulated.
 
 The native Franco static faces use an empty placeholder for an unused shared companion resource. No Haystack branding, older character face assets, Garmin SDK/device assets, activity records, developer signing keys or compiled private PRGs are included. The historical Claude fan-art example is not licensed as downloadable source.
 
