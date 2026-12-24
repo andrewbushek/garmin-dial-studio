@@ -1,0 +1,11 @@
+<resources>
+  <strings><string id="AppName">Patagonia Field</string></strings>
+  <bitmaps>
+    <bitmap id="Plate" filename="Plate.png" dithering="none" />
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" dithering="none" />
+  </bitmaps>
+  <fonts>
+    <font id="Cal" filename="Cal.fnt" antialias="true" />
+    <font id="Sun" filename="Sun.fnt" antialias="true" />
+  </fonts>
+</resources>

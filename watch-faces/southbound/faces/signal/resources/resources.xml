@@ -1,0 +1,31 @@
+<resources>
+  <strings><string id="AppName">Scout + Tilde Signal</string></strings>
+  <bitmaps>
+    <bitmap id="Twinkle01" filename="Twinkle01.png" dithering="none" />
+    <bitmap id="Twinkle02" filename="Twinkle02.png" dithering="none" />
+    <bitmap id="Twinkle03" filename="Twinkle03.png" dithering="none" />
+    <bitmap id="Twinkle04" filename="Twinkle04.png" dithering="none" />
+    <bitmap id="Twinkle05" filename="Twinkle05.png" dithering="none" />
+    <bitmap id="Twinkle06" filename="Twinkle06.png" dithering="none" />
+    <bitmap id="Twinkle07" filename="Twinkle07.png" dithering="none" />
+    <bitmap id="Twinkle08" filename="Twinkle08.png" dithering="none" />
+    <bitmap id="Twinkle09" filename="Twinkle09.png" dithering="none" />
+    <bitmap id="Twinkle10" filename="Twinkle10.png" dithering="none" />
+    <bitmap id="Twinkle11" filename="Twinkle11.png" dithering="none" />
+    <bitmap id="Twinkle12" filename="Twinkle12.png" dithering="none" />
+    <bitmap id="Twinkle13" filename="Twinkle13.png" dithering="none" />
+    <bitmap id="Twinkle14" filename="Twinkle14.png" dithering="none" />
+    <bitmap id="Twinkle15" filename="Twinkle15.png" dithering="none" />
+    <bitmap id="Twinkle16" filename="Twinkle16.png" dithering="none" />
+    <bitmap id="Twinkle17" filename="Twinkle17.png" dithering="none" />
+    <bitmap id="Twinkle18" filename="Twinkle18.png" dithering="none" />
+    <bitmap id="Twinkle19" filename="Twinkle19.png" dithering="none" />
+    <bitmap id="Plate" filename="Plate.png" dithering="none" />
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" dithering="none" />
+  </bitmaps>
+  <fonts>
+    <font id="Cal" filename="Cal.fnt" antialias="true" />
+    <font id="Display" filename="Display.fnt" antialias="true" />
+    <font id="Rest" filename="Rest.fnt" antialias="true" />
+  </fonts>
+</resources>

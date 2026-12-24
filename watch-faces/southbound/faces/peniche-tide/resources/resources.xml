@@ -1,0 +1,13 @@
+<resources>
+  <strings><string id="AppName">Peniche Tide</string></strings>
+  <bitmaps>
+    <bitmap id="Plate" filename="Plate.png" dithering="none" />
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" dithering="none" />
+  </bitmaps>
+  <fonts>
+    <font id="Cal" filename="Cal.fnt" antialias="true" />
+    <font id="Display" filename="Display.fnt" antialias="true" />
+    <font id="Value" filename="Value.fnt" antialias="true" />
+    <font id="Rest" filename="Rest.fnt" antialias="true" />
+  </fonts>
+</resources>
