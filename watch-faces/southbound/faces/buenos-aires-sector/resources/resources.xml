@@ -1,0 +1,10 @@
+<resources>
+  <strings><string id="AppName">Buenos Aires Sector</string></strings>
+  <bitmaps>
+    <bitmap id="Plate" filename="Plate.png" dithering="none" />
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" dithering="none" />
+  </bitmaps>
+  <fonts>
+    <font id="Cal" filename="Cal.fnt" antialias="true" />
+  </fonts>
+</resources>

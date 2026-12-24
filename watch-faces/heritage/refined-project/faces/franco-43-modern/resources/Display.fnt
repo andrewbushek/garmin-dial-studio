@@ -1,0 +1,17 @@
+info face="Display" size=120 bold=0 italic=0 unicode=1 smooth=1 aa=1 padding=0,0,0,0 spacing=0,0
+common lineHeight=101 base=101 scaleW=1328 scaleH=103 pages=1 packed=0
+page id=0 file="Display.png"
+chars count=13
+char id=48 x=2 y=2 width=79 height=99 xoffset=4 yoffset=1 xadvance=88 page=0 chnl=15
+char id=49 x=85 y=2 width=68 height=96 xoffset=10 yoffset=2 xadvance=88 page=0 chnl=15
+char id=50 x=168 y=2 width=70 height=97 xoffset=9 yoffset=1 xadvance=88 page=0 chnl=15
+char id=51 x=251 y=2 width=72 height=99 xoffset=8 yoffset=1 xadvance=88 page=0 chnl=15
+char id=52 x=334 y=2 width=79 height=96 xoffset=4 yoffset=2 xadvance=88 page=0 chnl=15
+char id=53 x=417 y=2 width=72 height=98 xoffset=8 yoffset=2 xadvance=88 page=0 chnl=15
+char id=54 x=500 y=2 width=76 height=99 xoffset=6 yoffset=1 xadvance=88 page=0 chnl=15
+char id=55 x=583 y=2 width=72 height=96 xoffset=8 yoffset=2 xadvance=88 page=0 chnl=15
+char id=56 x=666 y=2 width=75 height=99 xoffset=6 yoffset=1 xadvance=88 page=0 chnl=15
+char id=57 x=749 y=2 width=76 height=99 xoffset=6 yoffset=1 xadvance=88 page=0 chnl=15
+char id=58 x=832 y=2 width=20 height=72 xoffset=2 yoffset=26 xadvance=24 page=0 chnl=15
+char id=45 x=915 y=2 width=20 height=19 xoffset=2 yoffset=51 xadvance=24 page=0 chnl=15
+char id=32 x=998 y=2 width=1 height=1 xoffset=11 yoffset=1 xadvance=24 page=0 chnl=15
