@@ -1,0 +1,9 @@
+<resources>
+  <strings><string id="AppName">Fuga 43 Ride II</string></strings>
+  <bitmaps>
+    <bitmap id="Icon" filename="Icon.png" dithering="none"/>
+    <bitmap id="Plate" filename="Plate.png" dithering="none" automaticPalette="false" compress="true"/>
+    <bitmap id="Digits" filename="Digits.png" dithering="none" automaticPalette="false" compress="true"/>
+    <bitmap id="Labels" filename="Labels.png" dithering="none" automaticPalette="false" compress="true"/>
+  </bitmaps>
+</resources>

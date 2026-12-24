@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246" height="78" viewBox="0 0 246 78" stroke-linejoin="round">
+<defs>
+  <linearGradient id="fuselage" x2="0" y2="1">
+    <stop stop-color="#f2feff"/><stop offset=".08" stop-color="#47dfff"/><stop offset=".32" stop-color="#1671ed"/><stop offset=".48" stop-color="#183675"/><stop offset=".63" stop-color="#093191"/><stop offset=".86" stop-color="#085bee"/><stop offset="1" stop-color="#4bf5ff"/>
+  </linearGradient>
+  <linearGradient id="wing" x2="1" y2="0">
+    <stop stop-color="#11206a"/><stop offset=".29" stop-color="#0c95ff"/><stop offset=".45" stop-color="#51f9ff"/><stop offset=".63" stop-color="#0083ff"/><stop offset=".84" stop-color="#1631ac"/><stop offset="1" stop-color="#fd309c"/>
+  </linearGradient>
+  <linearGradient id="tread" x2="0" y2="1">
+    <stop stop-color="#839cbb"/><stop offset=".11" stop-color="#53597a"/><stop offset=".24" stop-color="#19213a"/><stop offset=".52" stop-color="#080e1b"/><stop offset=".8" stop-color="#101325"/><stop offset=".95" stop-color="#363d5a"/><stop offset="1" stop-color="#131423"/>
+  </linearGradient>
+  <linearGradient id="pod" x2="1" y2="0">
+    <stop stop-color="#113eff"/><stop offset=".22" stop-color="#6bebff"/><stop offset=".52" stop-color="#1464ff"/><stop offset=".88" stop-color="#041361"/><stop offset="1" stop-color="#fc2883"/>
+  </linearGradient>
+  <linearGradient id="visor" x2="1" y2="0"><stop stop-color="#00c8ed"/><stop offset=".4" stop-color="#213aae"/><stop offset=".7" stop-color="#071127"/><stop offset="1" stop-color="#06080d"/></linearGradient>
+  <g id="upper">
+    <!-- Edge trails and the shadow underneath the floor -->
+    <path d="M0 5L98 14 0 9Z M0 15L105 21 0 20Z M0 23L100 26 0 28Z M0 30L92 30 0 34Z M246 7L215 10 246 14Z M246 24L195 29 246 28Z" fill="#163072"/>
+    <path d="M0 2L70 13 0 6Z M0 33L76 30 0 37Z M246 30L181 34 246 32Z" fill="#0063ff"/>
+    <path d="M0 11L90 22 0 16Z M0 22L55 25 0 24Z M246 16L210 23 246 19Z" fill="#12dfff"/>
+    <path d="M0 12L54 17 0 13Z M246 16L212 22 246 17Z" fill="#fff"/>
+    <path d="M0 18L72 25 0 20Z M0 26L86 31 0 31Z M246 2L209 10 246 6Z" fill="#fa1989"/>
+    <path d="M0 28L54 30 0 29Z" fill="#ffbee0"/>
+    <path d="M48 34L70 34 78 19H140L149 26 156 39H48Z" fill="#0a1535" stroke="#0854aa" stroke-width="1"/>
+    <!-- Machined suspension arms -->
+    <path d="M57 19L53 39H57L61 19ZM66 18L89 39H83L62 18ZM174 18L156 37H160L178 19ZM181 18L197 38H193L179 19ZM177 17V38H180V17Z" fill="#354d7d"/>
+    <path d="M58 21L55 37 M68 21L84 37 M175 18L157 37 M182 19L196 37 M178 18V36" fill="none" stroke="#99b6e9" stroke-width=".9"/>
+    <!-- Rear wing and end plate -->
+    <path d="M32 14L46 18V40H32Z" fill="url(#wing)" stroke="#28bdff" stroke-width=".9"/>
+    <path d="M32 14L46 17V20L35 18V40H32Z" fill="#ff268a"/>
+    <path d="M36 19V39 M44 22V39" stroke="#d5fbff" stroke-width="1.1"/>
+    <path d="M38 19L42 22V39H38Z" fill="#1022a1"/>
+    <!-- Front aero elements -->
+    <path d="M201 7L226 5 229 39H206Z" fill="#0e2674" stroke="#58dbff"/>
+    <path d="M202 8L222 6 226 38H215L210 14H203Z" fill="url(#wing)"/>
+    <path d="M203 16L208 17 214 38H207Z" fill="#48dafa"/>
+    <path d="M201 8L225 5 228 39H225L221 9 202 12Z" fill="#ff268b"/>
+    <path d="M204 8L222 6 M213 12L217 30 M208 19L210 30" stroke="#b7f8ff" stroke-width="1"/>
+    <!-- Tires -->
+    <rect x="48.5" y="5" width="27" height="16.5" rx="3" fill="#010412" stroke="#7c95bd" stroke-width="1"/>
+    <rect x="50" y="6.3" width="24" height="13.8" rx="2" fill="url(#tread)"/>
+    <rect x="166" y="5.5" width="25" height="15" rx="2.8" fill="#010412" stroke="#7996ba" stroke-width="1"/>
+    <rect x="167.5" y="6.8" width="22" height="12.4" rx="1.8" fill="url(#tread)"/>
+    <path d="M51 7.5H72 M168.5 7.5H188" stroke="#d8f2ff" stroke-width="1.2"/>
+    <path d="M52 18H72 M169 17.5H187" stroke="#614776" stroke-width=".85"/>
+    <path d="M48 24L56 29 74 29 79 24 70 32 54 31Z" fill="#1a52bb"/>
+    <!-- Sidepods & intakes -->
+    <path d="M53 37C87 33 99 12 129 17Q140 18 146 32L147 39H52Z" fill="url(#pod)" stroke="#2dc3ff" stroke-width="1"/>
+    <path d="M66 34C90 30 109 10 135 20L115 25Z" fill="#fd177f"/>
+    <path d="M78 32Q109 18 127 19L113 23Z" fill="#ffd0f1"/>
+    <path d="M77 34L119 24Q134 18 141 29L133 32 127 27 119 28Z" fill="#1031ac"/>
+    <path d="M88 32L128 21 123 24Z" fill="#42efff"/>
+    <path d="M132 21Q142 22 144 32L138 30Z" fill="#020e24"/>
+    <path d="M147 34L151 24 154 24 150 35Z" fill="#1592f8"/>
+    <path d="M148 24L152 19 160 20 157 24Z" fill="#ff2080" stroke="#ffc4ed" stroke-width=".55"/>
+  </g>
+</defs>
+<rect width="246" height="78" fill="#080c18"/>
+<use xlink:href="#upper"/>
+<use xlink:href="#upper" transform="translate(0 78) scale(1 -1)"/>
+<path d="M0 38H34V40H0ZM228 38H246V40H228Z" fill="#ed0877"/>
+<path d="M46 35H61V43H46Z" fill="url(#fuselage)"/>
+<path d="M58 36L112 29H146L163 33 212 33Q222 33 222 39T212 45H163L146 49H112L58 42Z" fill="url(#fuselage)" stroke="#69e6ff" stroke-width="1"/>
+<path d="M60 38L113 30 107 37Z" fill="#b1ffff"/>
+<path d="M62 40L114 48 107 41Z" fill="#0053ff"/>
+<path d="M108 39Q108 33 116 33L122 39 116 45Q108 45 108 39Z" fill="#001037" stroke="#1bc3ff" stroke-width="1.5"/>
+<path d="M122 30Q141 26 155 39Q141 52 122 48Z" fill="#020817" stroke="#e7fbff" stroke-width="1.5"/>
+<path d="M129 32V46M149 39H159" stroke="#aed3e6" stroke-width="1.5"/>
+<circle cx="127" cy="39" r="6.5" fill="url(#visor)" stroke="#09b4ff"/>
+<path d="M124 35Q128 33 131 36L131 38 128 36Z" fill="#d6f8ff"/>
+<path d="M158 39L166 31 191 31 198 39 191 47H166Z" fill="#0d1f56" stroke="#0b6ef3" stroke-width="1"/>
+<path d="M159 39L165 32H169L163 39 169 46H165Z" fill="#ff168f"/>
+<path d="M190 32H195L202 39 195 46H190L196 39Z" fill="#37e7ff"/>
+<path d="M196 32L218 33Q222 33 222 39T218 45L197 46 215 40 215 38Z" fill="#ff268b"/>
+<!-- Hand-lettered, upright 43 -->
+<path fill="#fff" fill-rule="evenodd" d="M169 40L174 33H178V40H179V42.6H178V45H175V42.6H169Z M172 40H175V36Z M180 33H189V35.5L186 38Q190 38 190 41.5Q190 45 186 45H180V42.5H186Q187 42.5 187 41T186 40H182V38L185 35.5H180Z"/>
+</svg>

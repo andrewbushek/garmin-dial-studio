@@ -1,0 +1,213 @@
+{
+  "host": "fenix9pro51mm",
+  "app": "bone",
+  "mode": "controlled",
+  "sha256": "537e16287a122a718474f2fbfb4e84468fcad6a1369f17caf75c4dadee9575e0",
+  "sdk": "9.3.1",
+  "note": "Internal 246x322 rendering proxy in the fēnix simulator. No Edge 540 runtime or hardware tested.",
+  "input": "Synthetic cases applied to values(), with a test-only frame marker outside the field.",
+  "native_xyxy": [
+    115,
+    239,
+    581,
+    705
+  ],
+  "field_in_native_xyxy": [
+    110,
+    72,
+    356,
+    394
+  ],
+  "frames": [
+    {
+      "name": "case-00",
+      "host_ms": 199,
+      "field_sha256": "bf4e9b7563c4f35f9510e9a607c33f733952658f252aacd3045a6e4423acedeb",
+      "case": 0,
+      "description": "no-data"
+    },
+    {
+      "name": "case-01",
+      "host_ms": 2790,
+      "field_sha256": "598ba0b2dcc85f7cc1d755da447971a4a455dfe0943c652e99c87b9ecbee6cd6",
+      "case": 1,
+      "description": "mph-km"
+    },
+    {
+      "name": "case-02",
+      "host_ms": 4808,
+      "field_sha256": "6ae39914f7e9765b09f82b1ad897068d618d0365dc8da225f38eca032c0acb4d",
+      "case": 2,
+      "description": "mph-km-update"
+    },
+    {
+      "name": "case-03",
+      "host_ms": 6821,
+      "field_sha256": "de23aa3d2693575ba321a283c1e1c0d9619e5b7cffc88062a1f5445da813d549",
+      "case": 3,
+      "description": "mph-mi"
+    },
+    {
+      "name": "case-04",
+      "host_ms": 8836,
+      "field_sha256": "bec424d17ce7a745702e77637af414bc5b1703730d8ce79e9a9ceeafd59df436",
+      "case": 4,
+      "description": "zero-power"
+    },
+    {
+      "name": "case-05",
+      "host_ms": 10855,
+      "field_sha256": "9155ad3a9d414f36853e1a9b9f62b4bf6ce7400ba75ff7f3296039d36d755bf6",
+      "case": 5,
+      "description": "missing-sensors"
+    },
+    {
+      "name": "case-06",
+      "host_ms": 12872,
+      "field_sha256": "7a92bd6a999d75bcfb52cf4b7f73790c88b9af315f5598697dfa6df6353e34cd",
+      "case": 6,
+      "description": "large-values"
+    },
+    {
+      "name": "case-07",
+      "host_ms": 14746,
+      "field_sha256": "03b3aa1cce44eb8ad6d9ea7f3dfe8a6739da4021736d1bfc9592dfc0a74492c6",
+      "case": 7,
+      "description": "narrow-122x62",
+      "layout": [
+        122,
+        62
+      ]
+    },
+    {
+      "name": "case-08",
+      "host_ms": 16750,
+      "field_sha256": "331033333828f4998947eb29e7c6c3077d3826f013ad4f48f307fc40c9d3e644",
+      "case": 8,
+      "description": "half-246x160",
+      "layout": [
+        246,
+        160
+      ]
+    },
+    {
+      "name": "case-09",
+      "host_ms": 18900,
+      "field_sha256": "d2fedc61121ecdd9c2cc17af77f721b7e20b154dd26b03692c89457568e857f4",
+      "case": 9,
+      "description": "mixed-units"
+    },
+    {
+      "name": "case-10",
+      "host_ms": 20760,
+      "field_sha256": "bf4e9b7563c4f35f9510e9a607c33f733952658f252aacd3045a6e4423acedeb",
+      "case": 10,
+      "description": "timer-reset"
+    },
+    {
+      "name": "case-11",
+      "host_ms": 22778,
+      "field_sha256": "42566872d2436a9791fd5824fe072a8f7f55e5d998078ec1c7cbea4a6f0a11e6",
+      "case": 11,
+      "description": "known-km"
+    },
+    {
+      "name": "case-12",
+      "host_ms": 24788,
+      "field_sha256": "1c0f16801b3a6dfe32f228b6c53d76ad819fae55a3539b2c66b6e70b7a244646",
+      "case": 12,
+      "description": "known-mi"
+    },
+    {
+      "name": "case-13",
+      "host_ms": 26826,
+      "field_sha256": "26787caca1580f1a8f4bb8d836ea2d3df99b81fa7efd316b18d5d685c030ddce",
+      "case": 13,
+      "description": "negative-and-zero"
+    },
+    {
+      "name": "case-14",
+      "host_ms": 28747,
+      "field_sha256": "458c5e744f59b7c75f9edb97e210df77f48baeb430ff9804da25521fc063a110",
+      "case": 14,
+      "description": "missing-average"
+    }
+  ],
+  "status": "pass",
+  "cases": {
+    "0": {
+      "measurements": "power — pulse — avg — dist —KM speed — avg —MPH",
+      "callbacks": 1
+    },
+    "1": {
+      "measurements": "power 218 pulse 147 avg 138 dist 42.7KM speed 19.4 avg 16.6MPH",
+      "callbacks": 5
+    },
+    "2": {
+      "measurements": "power 251 pulse 153 avg 139 dist 42.8KM speed 20.4 avg 16.6MPH",
+      "callbacks": 7
+    },
+    "3": {
+      "measurements": "power 218 pulse 147 avg 138 dist 26.6MI speed 19.4 avg 16.6MPH",
+      "callbacks": 9
+    },
+    "4": {
+      "measurements": "power 0 pulse 144 avg 138 dist 42.8KM speed 18.3 avg 16.7MPH",
+      "callbacks": 11
+    },
+    "5": {
+      "measurements": "power — pulse — avg 138 dist 42.8KM speed 0.0 avg 16.7MPH",
+      "callbacks": 13
+    },
+    "6": {
+      "measurements": "power 1260 pulse 179 avg 151 dist 186.6KM speed 37.8 avg 21.5MPH",
+      "callbacks": 15
+    },
+    "7": {
+      "measurements": "power 218 pulse 147 avg 138 dist 42.7KM speed 19.4 avg 16.6MPH",
+      "callbacks": 17
+    },
+    "8": {
+      "measurements": "power 218 pulse 147 avg 138 dist 42.7KM speed 19.4 avg 16.6MPH",
+      "callbacks": 19
+    },
+    "9": {
+      "measurements": "power 0 pulse — avg — dist 125.1KM speed 26.8 avg 20.1MPH",
+      "callbacks": 21
+    },
+    "10": {
+      "measurements": "power — pulse — avg — dist —KM speed — avg —MPH",
+      "callbacks": 23
+    },
+    "11": {
+      "measurements": "power 205 pulse 129 avg 121 dist 16.1KM speed 22.4 avg 11.2MPH",
+      "callbacks": 25
+    },
+    "12": {
+      "measurements": "power 205 pulse 129 avg 121 dist 10.0MI speed 22.4 avg 11.2MPH",
+      "callbacks": 27
+    },
+    "13": {
+      "measurements": "power 0 pulse 127 avg 126 dist 0.0MI speed — avg 0.0MPH",
+      "callbacks": 29
+    },
+    "14": {
+      "measurements": "power 111 pulse 122 avg 119 dist 1.5KM speed 10.0 avg —MPH",
+      "callbacks": 31
+    }
+  },
+  "distinct_fields": 14,
+  "sources": {
+    "manifest.xml": "f9ca937dafdc007bfaec511c3599f1e9fdf341b79c4a7b3bc4a8a88781de03c3",
+    "monkey.jungle": "c925776fa773a398b8447275ef5af3a87b3489bf9b9e8a824fba3e3a706bbd22",
+    "resources/Digits.png": "d2297692bc05dad4fc1cb03918fc943e2ffab5773875b2716468880639ff6ab5",
+    "resources/Icon.png": "54e5ba8a02be268548bd1071c5b7d54cf4e93179bfef6545cdcd3530ce8202f9",
+    "resources/Labels.png": "a1cc5f0dc1929cadb059f542a8eea6ae5b571d81b56501e99ba0c4962d0a1cd3",
+    "resources/Plate.png": "aa34dfdb7f9dfcd558e70babe33908f72dca4602a81f8d2703e7d0e216af663b",
+    "resources/resources.xml": "da15f9149b6abbb930a9fb06bca1a5654a731475b0f7809277a57020122cdfc9",
+    "source/Layout.mc": "607f403442928276bf62c7eac0c36cdfe8b9a7d4181e6ec1835666de41824c2c",
+    "source/Ride.mc": "db56280d677ccedc6f16b16c141b0f4d482f70a21b125c8db8d8e7bac7e5eaa1"
+  },
+  "probe_sha256": "564ae1760792ca15c1f36c94b004114d45f40aaa31541f9682d0be1d0fb95ec3",
+  "surface": "Production onUpdate rendered into 16-bit Garmin BufferedBitmap"
+}

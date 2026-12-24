@@ -1,0 +1,98 @@
+EDGE 540    /    RIDE DATA FIELDS
+
+Each field fills one page in a cycling activity profile. Keep your usual
+map and ride pages. Neither field starts or stops recording, writes FIT
+data or changes navigation. The same six readings appear in both.
+
+Fuga 43 Ride II     FUGA43V2.PRG    Speed leads, followed by watts and HR
+Bone Endurance II   BONEV2.PRG      Distance and watts at the top
+
+The fields read the Edge’s current power in watts, current and activity-
+average heart rate in bpm, ride distance, and current and activity-average
+speed. Current and average speed always use mph. The MPH label applies to
+both. Distance follows the Edge’s setting for kilometers or miles under
+Menu > System > Units.
+
+A dash (—) means Garmin hasn’t supplied a reading. A real 0 W remains 0
+when coasting. A previous activity average may still be available after a
+live sensor disconnects. The fields never estimate watts from heart rate
+or speed. You need a paired power source that supplies power to Connect IQ.
+
+PRIVATE USB INSTALLATION   /   ONLY AFTER AN EDGE 540 BUILD
+
+1. Finish and save your ride. Make sure the port is dry and connect the
+   Edge 540 to a computer with a USB data cable.
+2. Open the Edge volume and locate its existing GARMIN/APPS folder.
+   Extract the install ZIP first. Copy only FUGA43V2.PRG, BONEV2.PRG or
+   both into that folder. Do not copy a source ZIP or any watch binary.
+   If prompted to replace an existing file, cancel and check its identity.
+3. Safely eject and disconnect the Edge. The fields appear in Connect IQ
+   when you add a data screen. They do not replace the home screen.
+
+ADD A FULL-PAGE SCREEN
+
+Facing the display, use the left-side Up and Down buttons to scroll.
+Press the upper-right Menu/Select button to choose. Hold it to open the
+menu or confirm a checkmark. The lower-right button on the side is Back.
+
+1. Hold Menu/Select. Open Activity Profiles, choose your cycling profile
+   and open Data Screens.
+2. Select Add Data Screen > Data Screen > Connect IQ.
+3. Select only Fuga 43 Ride II or only Bone Endurance II. Press Back and
+   hold Menu/Select for the checkmark.
+4. Choose the one-field layout with Up/Down. Select the right arrow,
+   then Done. Use Back to return. Repeat on its own page for the other
+   field if desired. Some firmware or profiles limit active CIQ fields.
+5. Start a ride in that profile as usual. Use Up/Down to switch pages.
+   If you see a compact tile, return to Data Screens > your page >
+   Layout and Data Fields and choose the one-field layout. Smaller
+   layouts intentionally show fewer readings.
+
+HEART RATE FROM THE FĒNIX
+
+1. Wear the watch. Hold the middle-left button and open Watch Settings >
+   Health & Wellness > Wrist Heart Rate > Broadcast Heart Rate. Press the
+   upper-right button to start. Stop broadcasting after the ride.
+2. Keep the watch within 3 m of the Edge and stay at least 10 m from
+   other riders’ sensors during pairing.
+3. On the Edge hold Menu/Select > Sensors > Add Sensor > Heart Rate.
+   Choose the watch’s sensor and Add. Confirm Connected. The field reads
+   whichever HR sensor the Edge is using. Check the Edge’s built-in HR
+   field if the value is missing. No separate CIQ pairing is needed.
+4. For watts, pair and wake a compatible power meter or trainer on the
+   Edge. Check the stock power display first. Some sources can report
+   power to Garmin’s native screen without exposing it to Connect IQ.
+
+REMOVE OR REPLACE
+
+1. In every profile using the field, open Data Screens > the page >
+   Layout and Data Fields. Use Up/Down for the layout, press Menu/Select,
+   select the same slot twice and choose a built-in replacement. Hold
+   Menu/Select to save. This is enough to stop using the CIQ field.
+2. To uninstall, connect the Edge and open Garmin Express. Select the
+   Edge 540 > IQ Apps. If listed, use the X for the exact field and Sync.
+   For a private sideload that is absent from the list, remove only the
+   known PRG from GARMIN/APPS while connected by USB if it still has the
+   exact name and checksum from your installation. Leave unfamiliar or
+   renamed files alone. Eject and disconnect.
+
+REFERENCES
+
+Garmin Edge 540 owner’s manual
+https://www8.garmin.com/manuals/webhelp/GUID-17DE938E-466A-4746-BDBF-7A6FC1B3A32C/EN-US/index.html
+
+Add a screen
+https://www8.garmin.com/manuals/webhelp/GUID-17DE938E-466A-4746-BDBF-7A6FC1B3A32C/EN-US/GUID-58CCEE56-34BF-44F4-ACCF-B81F6D716CA9.html
+
+Edit a screen
+https://www8.garmin.com/manuals/webhelp/GUID-17DE938E-466A-4746-BDBF-7A6FC1B3A32C/EN-US/GUID-0BC3CDC8-F0A2-430D-B5BD-927255E0F9E6.html
+
+Pair a sensor
+https://www8.garmin.com/manuals/webhelp/GUID-17DE938E-466A-4746-BDBF-7A6FC1B3A32C/EN-US/GUID-E2E2DC23-7B94-43B4-A30D-5FF32270BEC4.html
+
+Broadcast HR
+https://www8.garmin.com/manuals/webhelp/GUID-708A8F4D-9A78-49CF-9528-DE109BBCC472/EN-US/GUID-C9AFFA77-2E39-4079-8E55-58280EF8FE00.html
+
+Connect IQ sideloading and removal
+https://developer.garmin.com/connect-iq/connect-iq-basics/your-first-app/
+https://support.garmin.com/en-US/?faq=ZOJb1R5G9M4PKsnxOyIdv7

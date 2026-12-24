@@ -1,0 +1,12 @@
+*.der
+*.pem
+*.p12
+*.key
+*.prg
+*.iq
+*.set
+.env
+**/bin/
+**/build/
+**/__pycache__/
+.DS_Store

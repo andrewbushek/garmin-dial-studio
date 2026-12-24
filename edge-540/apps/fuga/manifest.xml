@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application entry="RideApp" id="1b69a25d495a469fa18aae4c5fd10c64" type="datafield" name="@Strings.AppName" launcherIcon="@Drawables.Icon" minApiLevel="3.2.0">
+    <iq:products><iq:product id="edge540"/></iq:products>
+    <iq:permissions/>
+    <iq:languages><iq:language>eng</iq:language></iq:languages>
+    <iq:barrels/>
+  </iq:application>
+</iq:manifest>

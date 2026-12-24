@@ -1,0 +1,70 @@
+{
+  "host": "fenix9pro51mm",
+  "app": "fuga",
+  "mode": "live",
+  "sha256": "6c84dcc17ab2b0ad3d2585f1c361cdebd6fdd391ae21aa942ef27c6da4352e17",
+  "sdk": "9.3.1",
+  "note": "Internal 246x322 rendering proxy in the fēnix simulator. No Edge 540 runtime or hardware tested.",
+  "input": "Garmin Activity Data simulation passed through the production compute(info) callback. No fixtures.",
+  "native_xyxy": [
+    115,
+    239,
+    581,
+    705
+  ],
+  "field_in_native_xyxy": [
+    110,
+    72,
+    356,
+    394
+  ],
+  "frames": [
+    {
+      "name": "first",
+      "host_ms": 4286,
+      "field_sha256": "3810d787c2499f94c264a2ae718270c8918f6b2871eb47d90c3dd1fa22421cf9",
+      "last_callback_before_encoding": "power 174 pulse 139 avg 138 dist 0.0MI speed 19.4 avg 19.2MPH"
+    },
+    {
+      "name": "next",
+      "host_ms": 7289,
+      "field_sha256": "93d9720104ae8b3bc68dabd6173ee08bd45de070d3ac90f0e9d4092167270d2f",
+      "last_callback_before_encoding": "power 174 pulse 140 avg 139 dist 0.0MI speed 19.6 avg 15.6MPH"
+    },
+    {
+      "name": "third",
+      "host_ms": 10286,
+      "field_sha256": "7638e1e650ab84fb31d1fbd6ed410244e1498ce4f2e6756b8f0eb456210469bd",
+      "last_callback_before_encoding": "power 174 pulse 140 avg 139 dist 0.0MI speed 19.3 avg 17.1MPH"
+    },
+    {
+      "name": "later",
+      "host_ms": 14283,
+      "field_sha256": "1c47d5a3309e4b40265960ff866afb8bfc7186ebf2cb96a0dbc6401e11bd252d",
+      "last_callback_before_encoding": "power 177 pulse 140 avg 139 dist 0.1MI speed 20.0 avg 19.6MPH"
+    },
+    {
+      "name": "final",
+      "host_ms": 20283,
+      "field_sha256": "129e09bb0e9387f481a824c9e3d87b5db0836a5e8a3f3963a1f13f25ac641b7b",
+      "last_callback_before_encoding": "power 177 pulse 140 avg 139 dist 0.1MI speed 20.1 avg 19.7MPH"
+    }
+  ],
+  "status": "pass",
+  "callbacks": 22,
+  "distinct_power_hr_readings": 17,
+  "distinct_fields": 5,
+  "sources": {
+    "manifest.xml": "ef7d17bb40bfb7159dae7157727b58eb71f827958cf3b8c4dcbf41417d217382",
+    "monkey.jungle": "c925776fa773a398b8447275ef5af3a87b3489bf9b9e8a824fba3e3a706bbd22",
+    "resources/Digits.png": "5dde5569ab68eebfba4e34286bc5eab3301beb80d0b62994f7cd2c549b1e1000",
+    "resources/Icon.png": "7797733b8d02e4fe65323afe69e2bbc684087733e67a588abdbcb97445baf6e2",
+    "resources/Labels.png": "7ac66282bff25560cce2bb421a78cefbf16e5f4485de14402088a0c1694b91e9",
+    "resources/Plate.png": "b749329fa3f4fb36bb34364b72a36cd9c10fe8896f4ca0f65d3fd4321dc07270",
+    "resources/resources.xml": "bf2f0f01f98468dca385015f5b8b4eb7b20d4710f928fc7304b18c5064de4e6b",
+    "source/Layout.mc": "a1b04c116a0b97ef2259dd170efa4a278f089db0260e4a378988dedb9c8c85df",
+    "source/Ride.mc": "db56280d677ccedc6f16b16c141b0f4d482f70a21b125c8db8d8e7bac7e5eaa1"
+  },
+  "probe_sha256": "d528edbb9fbe4818afac05332a10dc0c5369e9aee32803929b178f84f1250066",
+  "surface": "Production onUpdate rendered into 16-bit Garmin BufferedBitmap"
+}
