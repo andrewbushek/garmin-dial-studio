@@ -1,0 +1,6 @@
+<resources>
+<strings><string id="AppName">Colapinto 43</string><string id="DistanceLabel">Distance units</string><string id="TempLabel">Temperature units</string><string id="Watch">Use watch settings</string><string id="Miles">Miles</string><string id="Km">Kilometers</string><string id="Celsius">Celsius</string><string id="Fahrenheit">Fahrenheit</string></strings>
+<bitmaps><bitmap id="Background" filename="background.png"/><bitmap id="AodBackground" filename="aod-background.png"/><bitmap id="LauncherIcon" filename="launcher.png"/><bitmap id="WeatherUnknown" filename="weather-unknown.png"/><bitmap id="WeatherClear" filename="weather-clear.png"/><bitmap id="WeatherPartly" filename="weather-partly.png"/><bitmap id="WeatherCloud" filename="weather-cloud.png"/><bitmap id="WeatherRain" filename="weather-rain.png"/><bitmap id="WeatherStorm" filename="weather-storm.png"/><bitmap id="WeatherSnow" filename="weather-snow.png"/></bitmaps>
+<fonts><font id="Display" filename="Display.fnt" antialias="true"/><font id="AodDisplay" filename="AodDisplay.fnt" antialias="true"/></fonts>
+<properties><property id="DistanceUnits" type="number">0</property><property id="TemperatureUnits" type="number">0</property></properties>
+</resources>
